@@ -1,0 +1,1656 @@
+Actual Cuisine,Predicted Cuisine,Correct Prediction
+"North Indian, Mughlai, Chinese","North Indian, Mughlai",False
+"North Indian, Mughlai, Chinese",North Indian,False
+"Chinese, North Indian","North Indian, Chinese",False
+"Bakery, Desserts",North Indian,False
+North Indian,"North Indian, Chinese",False
+"Chinese, North Indian",Cafe,False
+Fast Food,Bakery,False
+Chinese,North Indian,False
+"Mughlai, Biryani","Pizza, Fast Food",False
+Chinese,Bakery,False
+Cafe,"North Indian, Chinese",False
+Fast Food,North Indian,False
+Fast Food,North Indian,False
+"Raw Meats, Fast Food",North Indian,False
+"American, Fast Food","Fast Food, Burger",False
+Bakery,North Indian,False
+Chinese,North Indian,False
+Bakery,Bakery,True
+"North Indian, Mughlai","North Indian, Mughlai",True
+Fast Food,Fast Food,True
+"North Indian, Chinese",North Indian,False
+Chinese,North Indian,False
+"Healthy Food, Juices",North Indian,False
+"Burger, American","Desserts, Sandwich",False
+"Desserts, Street Food",Street Food,False
+Naga,North Indian,False
+"Chinese, Fast Food",Cafe,False
+"North Indian, Continental, Mughlai, Asian",North Indian,False
+"Raw Meats, North Indian, Fast Food",North Indian,False
+"Bakery, Fast Food",Street Food,False
+Fast Food,North Indian,False
+"North Indian, Biryani",Cafe,False
+"North Indian, Mughlai, Chinese","North Indian, Chinese",False
+Mithai,Street Food,False
+"Fast Food, Beverages",North Indian,False
+"Pizza, Fast Food",North Indian,False
+"Ice Cream, Beverages, Fast Food",North Indian,False
+"Pizza, Sandwich",Mexican,False
+Chinese,"North Indian, Chinese",False
+"Raw Meats, North Indian, Fast Food",North Indian,False
+"Italian, Pizza",Cafe,False
+"Burger, Fast Food",North Indian,False
+"Desserts, Fast Food",Fast Food,False
+North Indian,Bakery,False
+"Fast Food, Burger","Fast Food, Burger",True
+North Indian,"Fast Food, Burger",False
+Cafe,Fast Food,False
+"Fast Food, Italian","Bakery, Fast Food",False
+"Burger, Desserts, Fast Food",Chinese,False
+"Street Food, South Indian, Mithai",North Indian,False
+"Cafe, Italian","North Indian, Mughlai",False
+"American, Fast Food, Salad, Healthy Food","American, Fast Food, Salad, Healthy Food",True
+"North Indian, South Indian",North Indian,False
+"South Indian, Chinese",North Indian,False
+"North Indian, Chinese, Continental, Italian","North Indian, Mughlai",False
+"Mithai, Street Food",North Indian,False
+"Fast Food, Chinese",Chinese,False
+Thai,"North Indian, Mughlai",False
+"North Indian, South Indian, Chinese, Fast Food","South Indian, North Indian, Chinese",False
+"Fast Food, Beverages",Desserts,False
+Mithai,North Indian,False
+Chinese,North Indian,False
+Bakery,North Indian,False
+"Street Food, Fast Food",North Indian,False
+"American, Burger",Mexican,False
+"Mughlai, North Indian, Chinese","North Indian, Mughlai",False
+"Cafe, Fast Food","North Indian, Chinese",False
+North Indian,North Indian,True
+Bakery,Ice Cream,False
+"South Indian, Chinese",Fast Food,False
+"North Indian, Mughlai, Chinese","Pizza, Fast Food",False
+"Mithai, Street Food",Street Food,False
+"North Indian, Chinese, Continental","North Indian, Chinese",False
+"Chinese, North Indian",North Indian,False
+"Japanese, Steak, Sushi",American,False
+South Indian,North Indian,False
+"North Indian, Chinese, Italian","North Indian, Chinese",False
+North Indian,Fast Food,False
+"North Indian, Biryani",Cafe,False
+"North Indian, South Indian, Chinese",North Indian,False
+"North Indian, Chinese, South Indian",North Indian,False
+"American, Fast Food","South Indian, North Indian, Chinese",False
+Asian,North Indian,False
+Bakery,Fast Food,False
+"North Indian, Chinese, Fast Food","North Indian, Chinese",False
+"North Indian, Chinese, Continental, Fast Food",Fast Food,False
+Cafe,"North Indian, Chinese",False
+Fast Food,North Indian,False
+"North Indian, Mughlai","North Indian, Chinese",False
+"Cafe, Continental, Chinese","North Indian, Mughlai",False
+North Indian,Seafood,False
+"North Indian, Chinese","North Indian, Mughlai, Chinese",False
+"Mithai, Street Food",North Indian,False
+"Kebab, Turkish Pizza",Street Food,False
+"North Indian, Mughlai","North Indian, Chinese",False
+"Bakery, Desserts",North Indian,False
+North Indian,North Indian,True
+"Pizza, Italian","North Indian, Mughlai",False
+Fast Food,"Ice Cream, Desserts",False
+Italian,North Indian,False
+"Chinese, Fast Food",Cafe,False
+North Indian,North Indian,True
+"North Indian, Chinese, Mughlai","Pizza, Fast Food",False
+"North Indian, Mughlai","American, Fast Food, Salad, Healthy Food",False
+"Bakery, Fast Food",North Indian,False
+"Mithai, Street Food",North Indian,False
+Street Food,North Indian,False
+"North Indian, Chinese",North Indian,False
+Beverages,"Fast Food, Beverages",False
+"Chinese, North Indian",North Indian,False
+"North Indian, Mughlai",North Indian,False
+"Fast Food, North Indian",North Indian,False
+"Mithai, Street Food",North Indian,False
+"Bakery, Desserts","North Indian, Chinese",False
+"Chinese, Thai","North Indian, Mughlai",False
+"North Indian, South Indian, Street Food, Mithai","American, Fast Food, Salad, Healthy Food",False
+"Mughlai, Fast Food",North Indian,False
+"Bakery, Desserts","North Indian, Chinese",False
+"Bakery, Desserts, Fast Food","North Indian, Chinese",False
+"North Indian, Rajasthani","North Indian, Mughlai",False
+Mithai,Street Food,False
+"North Indian, Chinese","North Indian, Chinese",True
+North Indian,"North Indian, Chinese",False
+"Pizza, Fast Food",Cafe,False
+Chinese,North Indian,False
+"North Indian, Mughlai",North Indian,False
+"Bakery, Fast Food, Chinese",Fast Food,False
+Chinese,"North Indian, Chinese",False
+"Fast Food, Beverages",North Indian,False
+"Fast Food, Beverages",Chinese,False
+North Indian,"Pizza, Fast Food",False
+"North Indian, Mughlai",Cafe,False
+"Chinese, Thai","North Indian, Chinese",False
+"North Indian, Chinese, Continental","North Indian, Chinese",False
+"North Indian, Mughlai","North Indian, Chinese",False
+"Cafe, Desserts",Fast Food,False
+"Bakery, Desserts",Fast Food,False
+Pizza,North Indian,False
+Italian,Cafe,False
+"Raw Meats, North Indian, Fast Food",North Indian,False
+Cafe,"North Indian, Mughlai",False
+Beverages,Beverages,True
+"North Indian, Chinese",Chinese,False
+"North Indian, Chinese","North Indian, Chinese",True
+Chinese,"Fast Food, Burger",False
+"South Indian, North Indian",North Indian,False
+Chinese,North Indian,False
+North Indian,"North Indian, Mughlai",False
+Street Food,Street Food,True
+"Chinese, North Indian, Fast Food, Italian",Pizza,False
+Ice Cream,North Indian,False
+"North Indian, Chinese","North Indian, Mughlai",False
+"North Indian, Mughlai, Chinese, Fast Food","North Indian, Mughlai, Chinese",False
+"North Indian, South Indian, Chinese",North Indian,False
+Fast Food,North Indian,False
+"North Indian, European, Mediterranean",North Indian,False
+Pizza,North Indian,False
+"Cafe, Fast Food",Fast Food,False
+"North Indian, Chinese, Continental","North Indian, Mughlai",False
+"Bakery, Desserts",North Indian,False
+North Indian,North Indian,True
+"North Indian, Chinese","North Indian, Mughlai",False
+"Burger, Fast Food",North Indian,False
+"North Indian, Mughlai",North Indian,False
+Biryani,North Indian,False
+"Fast Food, North Indian, Chinese","North Indian, Chinese",False
+Mughlai,"Raw Meats, North Indian, Fast Food",False
+"North Indian, Chinese, Continental",Cafe,False
+North Indian,North Indian,True
+North Indian,Cafe,False
+North Indian,Mithai,False
+North Indian,Chinese,False
+Burger,"Sushi, Japanese",False
+"American, Fast Food, Salad, Healthy Food","Fast Food, Burger",False
+Chinese,North Indian,False
+Chinese,Chinese,True
+"Bakery, Fast Food",Chinese,False
+"Raw Meats, North Indian, Fast Food",North Indian,False
+Street Food,Fast Food,False
+"Raw Meats, Fast Food",North Indian,False
+Fast Food,Ice Cream,False
+"Bakery, Desserts",North Indian,False
+"Continental, North Indian",Finger Food,False
+South Indian,Fast Food,False
+Chinese,"North Indian, Mughlai",False
+Ice Cream,Street Food,False
+Chinese,North Indian,False
+"Bakery, Desserts",North Indian,False
+"Bakery, Fast Food","Burger, Fast Food",False
+"North Indian, Mughlai","North Indian, Chinese",False
+Mithai,Ice Cream,False
+Indian,"Bakery, Desserts",False
+Fast Food,North Indian,False
+Street Food,Fast Food,False
+Cafe,"North Indian, Chinese",False
+American,Italian,False
+South Indian,North Indian,False
+"Pizza, Italian",Fast Food,False
+"Fast Food, Italian, Pizza",Fast Food,False
+"Bakery, Fast Food",North Indian,False
+Cafe,North Indian,False
+"Mithai, Street Food",North Indian,False
+"Chinese, Fast Food",Cafe,False
+"North Indian, Mughlai, Fast Food","North Indian, Chinese",False
+"Cafe, Desserts",Cafe,False
+Street Food,North Indian,False
+"Pizza, Italian",Cafe,False
+"North Indian, Chinese","North Indian, Mughlai",False
+"Italian, Fast Food",Cafe,False
+Bengali,"North Indian, Chinese",False
+Bakery,North Indian,False
+Street Food,Street Food,True
+Fast Food,North Indian,False
+Cafe,Cafe,True
+Street Food,Street Food,True
+Cafe,Cafe,True
+"North Indian, Chinese",North Indian,False
+Fast Food,North Indian,False
+"Cafe, Fast Food",Fast Food,False
+Beverages,North Indian,False
+"North Indian, Chinese","North Indian, Chinese",True
+Mughlai,North Indian,False
+"Desserts, Ice Cream",Fast Food,False
+"Chinese, North Indian","North Indian, Chinese",False
+"Chinese, North Indian, Mughlai",North Indian,False
+North Indian,North Indian,True
+"Chinese, Tibetan",North Indian,False
+Chinese,North Indian,False
+North Indian,North Indian,True
+"Fast Food, Desserts",North Indian,False
+"Fast Food, North Indian",North Indian,False
+"North Indian, Mughlai","North Indian, Chinese",False
+"North Indian, Mughlai",North Indian,False
+"North Indian, Chinese","North Indian, Chinese",True
+"North Indian, Chinese","North Indian, Chinese",True
+"Fast Food, Italian",Bakery,False
+Fast Food,"North Indian, Chinese",False
+Chinese,Chinese,True
+Biryani,"North Indian, Chinese",False
+"Cafe, Fast Food","North Indian, Chinese",False
+"Tibetan, Chinese",North Indian,False
+American,"North Indian, Chinese",False
+North Indian,North Indian,True
+"Fast Food, Burger","American, Fast Food, Salad, Healthy Food",False
+Fast Food,North Indian,False
+"North Indian, Chinese","North Indian, Chinese",True
+Bakery,North Indian,False
+"North Indian, South Indian, Mughlai",North Indian,False
+"North Indian, Mughlai, Chinese",North Indian,False
+"Fast Food, Beverages",North Indian,False
+North Indian,North Indian,True
+Bakery,North Indian,False
+"North Indian, Chinese",Cafe,False
+Rajasthani,"North Indian, Chinese",False
+"North Indian, South Indian, Fast Food",North Indian,False
+Fast Food,Street Food,False
+North Indian,North Indian,True
+Bakery,"North Indian, Chinese",False
+"Italian, Pizza, Fast Food","North Indian, Mughlai",False
+North Indian,North Indian,True
+"American, Fast Food, Salad, Healthy Food","Fast Food, Burger",False
+Finger Food,Finger Food,True
+Fast Food,North Indian,False
+North Indian,North Indian,True
+"North Indian, Mughlai, Chinese","North Indian, Chinese",False
+Chinese,North Indian,False
+"Ice Cream, Desserts",North Indian,False
+Mithai,North Indian,False
+"North Indian, Mughlai",Cafe,False
+North Indian,North Indian,True
+"North Indian, Chinese, South Indian","North Indian, Mughlai",False
+Street Food,Fast Food,False
+Bakery,North Indian,False
+Fast Food,North Indian,False
+"North Indian, Chinese, South Indian",North Indian,False
+"Mughlai, North Indian","North Indian, Mughlai",False
+"Indian, Street Food",Mexican,False
+"Mithai, Street Food",North Indian,False
+North Indian,"North Indian, Mughlai",False
+American,"Burger, American",False
+"Ice Cream, Desserts",North Indian,False
+BBQ,Mexican,False
+"Mughlai, Biryani",Cafe,False
+North Indian,North Indian,True
+Cafe,"North Indian, Mughlai",False
+North Indian,"Chinese, Fast Food",False
+Chinese,Chinese,True
+"Burger, Desserts, Fast Food",Cafe,False
+"Pizza, Fast Food","North Indian, Chinese",False
+"Mughlai, North Indian","North Indian, Chinese",False
+"South Indian, North Indian","North Indian, Mughlai",False
+"Bakery, Desserts, Fast Food","Burger, Fast Food",False
+"Asian, Thai",Mexican,False
+"North Indian, Chinese, Continental","North Indian, Mughlai",False
+"North Indian, Fast Food","North Indian, Chinese",False
+Mughlai,North Indian,False
+North Indian,North Indian,True
+"North Indian, Chinese, Italian, Continental","North Indian, Mughlai",False
+"North Indian, Chinese",Chinese,False
+"North Indian, Mughlai","North Indian, Chinese",False
+"North Indian, South Indian",North Indian,False
+North Indian,North Indian,True
+"North Indian, Mughlai, Chinese","North Indian, Chinese",False
+"Ice Cream, Desserts",North Indian,False
+"Ice Cream, Desserts",North Indian,False
+"Chinese, Thai, Fast Food",Cafe,False
+American,"North Indian, Mughlai",False
+Mexican,Chinese,False
+Cafe,"North Indian, Mughlai, Chinese",False
+Ice Cream,North Indian,False
+"American, Tex-Mex","North Indian, Mughlai",False
+"Healthy Food, Beverages",Cafe,False
+"Fast Food, Street Food",North Indian,False
+"North Indian, Mughlai, Chinese","North Indian, Mughlai",False
+North Indian,North Indian,True
+"Chinese, Fast Food",North Indian,False
+"Italian, Pizza, Fast Food","North Indian, Mughlai",False
+"North Indian, Chinese",North Indian,False
+"American, Mexican","North Indian, Mughlai",False
+"North Indian, Chinese",North Indian,False
+"North Indian, Chinese","American, Fast Food, Salad, Healthy Food",False
+North Indian,North Indian,True
+Bakery,North Indian,False
+"Bakery, Fast Food",Street Food,False
+Mughlai,"North Indian, Chinese",False
+"North Indian, Mughlai",North Indian,False
+"South Indian, North Indian, Chinese","North Indian, Chinese",False
+"Japanese, Sushi",North Indian,False
+"Continental, American",North Indian,False
+"Desserts, Ice Cream",North Indian,False
+"North Indian, Fast Food",North Indian,False
+North Indian,North Indian,True
+"Chinese, Continental","North Indian, Mughlai",False
+"North Indian, Street Food, Fast Food",North Indian,False
+"Biryani, North Indian, Hyderabadi","North Indian, Continental, Mexican, Italian",False
+"Chinese, Fast Food",Fast Food,False
+"North Indian, Chinese, Fast Food","North Indian, Chinese",False
+"Cafe, Italian","North Indian, Chinese",False
+"North Indian, Mughlai",North Indian,False
+Cafe,Cafe,True
+"Biryani, Mughlai",Cafe,False
+Fast Food,Fast Food,True
+"Burger, Fast Food","Fast Food, Burger",False
+"Chinese, Fast Food",Fast Food,False
+"North Indian, South Indian, Chinese, Fast Food","North Indian, Chinese",False
+"North Indian, Chinese","North Indian, Chinese",True
+"North Indian, Fast Food, South Indian","American, Fast Food, Salad, Healthy Food",False
+Beverages,Bakery,False
+Mithai,North Indian,False
+"North Indian, Chinese, Continental, Thai",Cafe,False
+"American, Italian, Pizza",American,False
+"North Indian, South Indian, Chinese","North Indian, Chinese",False
+Biryani,"Fast Food, Beverages",False
+"North Indian, Italian, Continental","North Indian, Chinese",False
+"Thai, Chinese","North Indian, Chinese",False
+"Bakery, Desserts, Beverages",Desserts,False
+"Bakery, Desserts",North Indian,False
+Finger Food,"North Indian, Chinese",False
+Bakery,North Indian,False
+"Chinese, Mughlai","North Indian, Chinese",False
+"Ice Cream, Desserts",Street Food,False
+"Pizza, Fast Food","Pizza, Fast Food",True
+"North Indian, Chinese, Mughlai","North Indian, Chinese",False
+"Chinese, North Indian","North Indian, Chinese",False
+"North Indian, Continental, Chinese","North Indian, Chinese",False
+"Chinese, North Indian","American, Fast Food, Salad, Healthy Food",False
+"North Indian, Chinese","Mithai, North Indian",False
+"Pizza, Fast Food","North Indian, Chinese",False
+Mughlai,Chinese,False
+"American, Fast Food, Salad, Healthy Food","American, Fast Food, Salad, Healthy Food",True
+"Pizza, Fast Food","Italian, Pizza, Bakery",False
+North Indian,"Bakery, Desserts, Fast Food",False
+Chinese,Cafe,False
+Cafe,"Bakery, Desserts, Fast Food",False
+Southern,Mexican,False
+Chinese,North Indian,False
+Cafe,Cafe,True
+North Indian,North Indian,True
+Ice Cream,North Indian,False
+"Bakery, Fast Food",Fast Food,False
+"North Indian, Chinese","North Indian, Chinese",True
+Street Food,North Indian,False
+Biryani,North Indian,False
+"North Indian, Mughlai, Chinese",North Indian,False
+"North Indian, Chinese, Italian","Burger, Fast Food",False
+"Chinese, Thai","North Indian, Mughlai",False
+"Street Food, Beverages",Street Food,False
+Chinese,"North Indian, Mughlai",False
+"Mughlai, North Indian","North Indian, Chinese",False
+"Fast Food, Burger","Fast Food, Burger",True
+"Fast Food, North Indian",North Indian,False
+"Desserts, Beverages",Ice Cream,False
+North Indian,North Indian,True
+"Fast Food, Bakery","Bakery, Desserts",False
+"Chinese, Fast Food",North Indian,False
+"Continental, Italian","North Indian, Mughlai",False
+Healthy Food,North Indian,False
+Cafe,Cafe,True
+"Fast Food, North Indian",North Indian,False
+Chinese,North Indian,False
+"North Indian, Chinese",North Indian,False
+North Indian,North Indian,True
+"Bakery, Fast Food",Ice Cream,False
+"North Indian, Chinese, Fast Food","North Indian, Mughlai",False
+"Italian, Pizza",North Indian,False
+"Raw Meats, Fast Food",North Indian,False
+"Cafe, Chinese",North Indian,False
+"South Indian, Chinese",South Indian,False
+Chinese,North Indian,False
+North Indian,North Indian,True
+"North Indian, Street Food","North Indian, Chinese",False
+"North Indian, Chinese","North Indian, Chinese",True
+"South Indian, Fast Food",North Indian,False
+Indian,Fast Food,False
+Mithai,North Indian,False
+"North Indian, Fast Food, Chinese","North Indian, Chinese",False
+Afghani,"North Indian, Mughlai",False
+"North Indian, Chinese, Fast Food",North Indian,False
+"North Indian, Continental, Fast Food","American, Fast Food, Salad, Healthy Food",False
+"Fast Food, Burger",North Indian,False
+North Indian,North Indian,True
+Cafe,Cafe,True
+"North Indian, Mughlai, Chinese","Pizza, Fast Food",False
+"North Indian, Fast Food, Italian, Asian","Continental, Healthy Food",False
+North Indian,North Indian,True
+North Indian,North Indian,True
+North Indian,North Indian,True
+"North Indian, Chinese, South Indian, Fast Food","North Indian, Chinese",False
+North Indian,North Indian,True
+"Pizza, Fast Food",North Indian,False
+"North Indian, Chinese","North Indian, Chinese",True
+"North Indian, Fast Food",North Indian,False
+"North Indian, Continental, Asian",Cafe,False
+"Japanese, Sushi",Mexican,False
+"Bakery, Desserts",Cafe,False
+Continental,Cafe,False
+"Bakery, Desserts",North Indian,False
+North Indian,North Indian,True
+"Chinese, North Indian","North Indian, Chinese",False
+"Japanese, Korean",North Indian,False
+North Indian,"North Indian, Chinese",False
+"Mughlai, North Indian","North Indian, Chinese",False
+"Mithai, Street Food",Ice Cream,False
+Street Food,Chinese,False
+"North Indian, Mughlai","North Indian, Chinese",False
+"Pizza, Fast Food",Cafe,False
+Chinese,Cafe,False
+"Pizza, Fast Food","Pizza, Fast Food",True
+"Fast Food, Chinese",Fast Food,False
+Street Food,North Indian,False
+"Mithai, Street Food",North Indian,False
+North Indian,"North Indian, Chinese",False
+"North Indian, Continental",North Indian,False
+North Indian,North Indian,True
+"Ice Cream, Desserts",North Indian,False
+"Burger, Fast Food",North Indian,False
+Biryani,"North Indian, Chinese",False
+Chinese,"North Indian, Mughlai",False
+Street Food,Street Food,True
+"North Indian, Chinese","North Indian, Chinese",True
+Cafe,Fast Food,False
+Fast Food,"North Indian, Mughlai",False
+"North Indian, Chinese",North Indian,False
+Cafe,Cafe,True
+"North Indian, Chinese",Cafe,False
+"North Indian, Mughlai","Burger, Desserts, Fast Food",False
+"Cafe, Italian, Desserts, Fast Food, Chinese, Tea","North Indian, Mughlai",False
+Beverages,North Indian,False
+Chinese,North Indian,False
+Bakery,North Indian,False
+"Pizza, Fast Food","North Indian, Mughlai",False
+"Chinese, Italian, North Indian","Pizza, Fast Food",False
+Fast Food,North Indian,False
+"Bakery, Desserts","North Indian, Chinese",False
+"North Indian, Mughlai","North Indian, Chinese",False
+South Indian,North Indian,False
+"Pizza, Fast Food","North Indian, Chinese",False
+"Chinese, North Indian","North Indian, Chinese",False
+Finger Food,"North Indian, Chinese",False
+Bakery,North Indian,False
+"Bakery, Chinese, Fast Food",North Indian,False
+"North Indian, Mughlai, Chinese","North Indian, Chinese",False
+North Indian,North Indian,True
+"North Indian, Chinese",North Indian,False
+Fast Food,North Indian,False
+"Continental, Chinese, North Indian",South American,False
+"Bakery, Desserts","North Indian, Chinese",False
+North Indian,North Indian,True
+Chinese,North Indian,False
+"Bakery, Italian, Chinese, Mexican",North Indian,False
+"Bakery, Fast Food",Fast Food,False
+Biryani,"North Indian, Chinese",False
+North Indian,North Indian,True
+"Burger, Fast Food, Chinese",North Indian,False
+North Indian,North Indian,True
+"North Indian, Chinese","North Indian, Chinese",True
+Chinese,Fast Food,False
+"Chinese, North Indian",North Indian,False
+"North Indian, Mughlai, Chinese","North Indian, Chinese",False
+North Indian,North Indian,True
+Cafe,Cafe,True
+North Indian,"North Indian, Mughlai",False
+"Bakery, Desserts",Fast Food,False
+Asian,European,False
+"Sushi, Asian","North Indian, Mughlai, Chinese",False
+Cafe,Cafe,True
+North Indian,North Indian,True
+"North Indian, Street Food","Bakery, Desserts",False
+"European, Italian",Finger Food,False
+North Indian,North Indian,True
+Chinese,North Indian,False
+North Indian,North Indian,True
+"American, Fast Food, Burger","American, Fast Food, Salad, Healthy Food",False
+"North Indian, Chinese","Pizza, Fast Food",False
+North Indian,North Indian,True
+"Fast Food, Beverages",North Indian,False
+"Cafe, Bakery","North Indian, Chinese",False
+"Ice Cream, Desserts",North Indian,False
+"North Indian, Chinese",North Indian,False
+"North Indian, Fast Food","North Indian, Chinese",False
+"Mughlai, North Indian","North Indian, Mughlai",False
+North Indian,North Indian,True
+"Raw Meats, Fast Food, North Indian",Street Food,False
+"Fast Food, North Indian, Chinese",North Indian,False
+"North Indian, Fast Food, Mughlai",North Indian,False
+"American, Bar Food",Seafood,False
+Bakery,North Indian,False
+"Chinese, South Indian",North Indian,False
+Japanese,"North Indian, Chinese",False
+North Indian,Bakery,False
+Mughlai,North Indian,False
+German,"Japanese, Sushi",False
+"Ice Cream, Desserts",North Indian,False
+"Raw Meats, North Indian, Fast Food",North Indian,False
+North Indian,North Indian,True
+Fast Food,North Indian,False
+"North Indian, Street Food",North Indian,False
+Fast Food,Street Food,False
+"Fast Food, Burger","Fast Food, Burger",True
+"North Indian, Street Food",North Indian,False
+Bakery,North Indian,False
+North Indian,North Indian,True
+Bakery,North Indian,False
+Street Food,Italian,False
+"Fast Food, Chinese",North Indian,False
+"American, Fast Food","North Indian, Mughlai",False
+"North Indian, Mughlai","North Indian, Chinese",False
+Bakery,"Fast Food, Burger",False
+"Desserts, Bakery, Fast Food",North Indian,False
+"Fast Food, Chinese",North Indian,False
+Mughlai,Cafe,False
+Chinese,North Indian,False
+"Chinese, Thai","Chinese, Thai",True
+"North Indian, Mughlai, Chinese",Cafe,False
+Chinese,Mexican,False
+"North Indian, Fast Food",North Indian,False
+"North Indian, European","North Indian, Mughlai, Chinese",False
+North Indian,North Indian,True
+"Bakery, Desserts, Fast Food",Fast Food,False
+North Indian,North Indian,True
+North Indian,North Indian,True
+Chinese,"North Indian, Mughlai",False
+"Mithai, North Indian",North Indian,False
+"Italian, Chinese, Continental, Thai, Mediterranean, Lebanese","North Indian, Mughlai",False
+"Street Food, North Indian","Mithai, Street Food",False
+Street Food,Street Food,True
+Mughlai,North Indian,False
+North Indian,Cafe,False
+"Mediterranean, Italian, European",Modern Indian,False
+"Bakery, Desserts",North Indian,False
+"Continental, North Indian, Chinese","North Indian, Mughlai",False
+Steak,Street Food,False
+"North Indian, South Indian, Chinese, Fast Food",North Indian,False
+"North Indian, Mughlai","Cafe, Italian, Desserts, Fast Food, Chinese, Tea",False
+Ice Cream,North Indian,False
+"North Indian, Chinese",North Indian,False
+"North Indian, Chinese","North Indian, Mughlai",False
+"Chinese, North Indian","North Indian, Mughlai",False
+Mexican,Mexican,True
+Cafe,"North Indian, Chinese",False
+"North Indian, Fast Food","Burger, Fast Food",False
+"Bakery, Desserts","North Indian, Chinese",False
+"South Indian, North Indian, Chinese",South Indian,False
+North Indian,Bakery,False
+Cafe,"North Indian, Mughlai",False
+South Indian,Fast Food,False
+Chinese,North Indian,False
+"North Indian, Chinese, Mughlai",Fast Food,False
+"North Indian, Continental, Chinese",Chinese,False
+"Biryani, Hyderabadi",Bakery,False
+"Italian, North Indian, Continental","North Indian, Mughlai",False
+North Indian,North Indian,True
+"Pizza, Fast Food","Pizza, Fast Food",True
+"North Indian, Biryani",Chinese,False
+Chinese,North Indian,False
+"Raw Meats, North Indian, Fast Food",North Indian,False
+"Biryani, North Indian, Mughlai","North Indian, Mughlai",False
+"Healthy Food, Salad","Burger, Desserts, Fast Food",False
+"Chinese, Fast Food",North Indian,False
+"North Indian, Chinese","North Indian, Chinese",True
+Cafe,"North Indian, Chinese",False
+Brazilian,Brazilian,True
+Indian,American,False
+"Continental, American, Asian, North Indian",North Indian,False
+"Bakery, Desserts, Fast Food",Fast Food,False
+"Raw Meats, North Indian, Fast Food",Fast Food,False
+"Portuguese, African","North Indian, Mughlai",False
+North Indian,North Indian,True
+North Indian,Fast Food,False
+"North Indian, Chinese, Continental","North Indian, Chinese",False
+"Raw Meats, North Indian",North Indian,False
+"Bakery, Desserts",North Indian,False
+"Italian, Continental",Finger Food,False
+"Chinese, North Indian",Fast Food,False
+"North Indian, Chinese",North Indian,False
+"Pizza, Fast Food","North Indian, Mughlai, Chinese",False
+"Bakery, Desserts, Fast Food","Bakery, Desserts, Fast Food",True
+"American, Fast Food, Salad, Healthy Food","North Indian, Chinese",False
+North Indian,North Indian,True
+"North Indian, Mughlai","North Indian, Mughlai",True
+Chinese,Mexican,False
+"Chinese, Thai, Seafood","North Indian, Chinese",False
+"Mughlai, North Indian","North Indian, Chinese",False
+"Desserts, Street Food","Mithai, Street Food",False
+"Fast Food, Pizza","North Indian, Chinese",False
+"Chinese, Seafood, Japanese","North Indian, Chinese",False
+International,"Fast Food, Burger",False
+"North Indian, Chinese, Continental","North Indian, Mughlai",False
+"North Indian, Mughlai",North Indian,False
+French,American,False
+"Cafe, European","North Indian, Mughlai",False
+"North Indian, Continental","North Indian, Chinese",False
+"North Indian, Chinese","American, Fast Food, Salad, Healthy Food",False
+Mughlai,North Indian,False
+"Mithai, Street Food",North Indian,False
+"Italian, Pizza","North Indian, Mughlai",False
+North Indian,North Indian,True
+"Bakery, Fast Food","Bakery, Fast Food",True
+"Bakery, Fast Food",North Indian,False
+"North Indian, Mughlai",Cafe,False
+North Indian,"Fast Food, Burger",False
+"North Indian, Mughlai, Chinese",North Indian,False
+"North Indian, Chinese",North Indian,False
+North Indian,"North Indian, Mughlai",False
+Mexican,North Indian,False
+Mediterranean,"North Indian, Mughlai",False
+"Raw Meats, North Indian, Fast Food",North Indian,False
+Mughlai,Fast Food,False
+Cafe,"North Indian, Chinese",False
+Fast Food,Fast Food,True
+Fast Food,Fast Food,True
+"North Indian, Mughlai","North Indian, Chinese",False
+Street Food,North Indian,False
+"North Indian, Chinese, Mughlai","North Indian, Mughlai",False
+Lebanese,North Indian,False
+Bakery,North Indian,False
+Fast Food,Bakery,False
+North Indian,South Indian,False
+"Bakery, Desserts",Cafe,False
+"Asian, Thai, Chinese","North Indian, Mughlai",False
+Chinese,North Indian,False
+Cafe,North Indian,False
+"North Indian, Mughlai, Chinese","North Indian, Mughlai",False
+"North Indian, Chinese, Continental","North Indian, Mughlai",False
+"Raw Meats, Fast Food",North Indian,False
+"Biryani, North Indian","North Indian, Chinese",False
+"Mexican, American, Tex-Mex, Burger",North Indian,False
+"Bakery, Desserts, Fast Food","Cafe, Fast Food",False
+"North Indian, Chinese, Continental, Italian","North Indian, Mughlai",False
+"North Indian, Mughlai",North Indian,False
+"North Indian, Chinese","American, Fast Food, Salad, Healthy Food",False
+Chinese,North Indian,False
+"Desserts, Ice Cream",North Indian,False
+"North Indian, Mughlai","North Indian, Chinese",False
+Cafe,Cafe,True
+North Indian,North Indian,True
+"Fast Food, North Indian",North Indian,False
+"Chinese, Thai",Cafe,False
+"North Indian, Chinese","North Indian, Chinese",True
+Chinese,North Indian,False
+Maharashtrian,North Indian,False
+"North Indian, Chinese",Chinese,False
+"North Indian, Chinese","North Indian, Mughlai, Chinese",False
+"Bakery, Desserts, Fast Food",Fast Food,False
+Chinese,Cafe,False
+"South Indian, Chinese, Fast Food",North Indian,False
+Fast Food,Bakery,False
+"North Indian, Mughlai, Chinese",North Indian,False
+Fast Food,Fast Food,True
+"Pizza, Fast Food","Pizza, Fast Food",True
+"Cafe, North Indian, Chinese","North Indian, Mughlai",False
+"Fast Food, Pizza",North Indian,False
+"North Indian, Mughlai, Chinese","American, Fast Food, Salad, Healthy Food",False
+Indian,American,False
+Chinese,North Indian,False
+"Chinese, Thai","North Indian, Mughlai",False
+"Cafe, Tea",Fast Food,False
+Fast Food,North Indian,False
+"North Indian, Mughlai","North Indian, Chinese",False
+"Biryani, Mughlai",North Indian,False
+North Indian,North Indian,True
+Mughlai,"North Indian, Chinese",False
+"Fast Food, Turkish",Cafe,False
+"North Indian, Italian, Chinese",Cafe,False
+Fast Food,North Indian,False
+"North Indian, Chinese, South Indian","North Indian, Chinese",False
+North Indian,North Indian,True
+"American, BBQ, Burger",Ice Cream,False
+North Indian,"North Indian, Mughlai",False
+"North Indian, Mughlai",North Indian,False
+Chinese,Chinese,True
+"North Indian, Mughlai",North Indian,False
+"Fast Food, North Indian",North Indian,False
+North Indian,North Indian,True
+"North Indian, Mughlai","North Indian, Mughlai",True
+"North Indian, Chinese",North Indian,False
+North Indian,North Indian,True
+Cafe,"North Indian, Mughlai",False
+Fast Food,North Indian,False
+South Indian,North Indian,False
+"Cafe, Fast Food, North Indian","Burger, Fast Food",False
+"Ice Cream, Desserts",North Indian,False
+"Cafe, North Indian, Chinese",Mexican,False
+"North Indian, Chinese, Italian",Cafe,False
+Pizza,North Indian,False
+North Indian,North Indian,True
+"Chinese, Fast Food",Fast Food,False
+North Indian,North Indian,True
+"Desserts, Beverages",Fast Food,False
+North Indian,North Indian,True
+"Mithai, Street Food",North Indian,False
+"Desserts, Ice Cream","Cafe, Bakery, Desserts",False
+"Hawaiian, Seafood, Steak",American,False
+Filipino,"North Indian, Mughlai",False
+"North Indian, Fast Food",North Indian,False
+"North Indian, Chinese, Fast Food",North Indian,False
+Cafe,North Indian,False
+"Chinese, South Indian, Fast Food",North Indian,False
+South Indian,Fast Food,False
+Fast Food,"American, Fast Food, Salad, Healthy Food",False
+Fast Food,North Indian,False
+"Fast Food, Burger","American, Fast Food, Salad, Healthy Food",False
+Unknown,Unknown,True
+Cafe,"North Indian, Mughlai",False
+"North Indian, Mughlai","North Indian, Chinese",False
+"North Indian, Mughlai",Cafe,False
+"Mughlai, North Indian","North Indian, Mughlai",False
+North Indian,North Indian,True
+"Burger, Desserts, Fast Food","North Indian, Chinese",False
+"North Indian, Mughlai",North Indian,False
+North Indian,North Indian,True
+"Fast Food, Burger",North Indian,False
+"Chinese, North Indian",North Indian,False
+"North Indian, Chinese","North Indian, Chinese",True
+"North Indian, Chinese",Cafe,False
+"Biryani, Mughlai","Fast Food, Burger",False
+"Bakery, Fast Food",South Indian,False
+"Pizza, Fast Food","Pizza, Fast Food",True
+"Chinese, Asian","North Indian, Mughlai, Chinese",False
+Chinese,North Indian,False
+North Indian,North Indian,True
+"North Indian, Fast Food","North Indian, Mughlai, Chinese",False
+"Burger, Fast Food","Burger, Fast Food",True
+North Indian,North Indian,True
+"Chinese, Fast Food",North Indian,False
+"Continental, Fast Food","North Indian, Chinese",False
+"American, Breakfast",Mexican,False
+Ice Cream,North Indian,False
+"Fast Food, Burger",North Indian,False
+"Finger Food, North Indian, Chinese","North Indian, Chinese",False
+"North Indian, Chinese",North Indian,False
+"North Indian, South Indian","North Indian, Chinese",False
+Fast Food,Cafe,False
+North Indian,"European, American, Street Food",False
+Desserts,North Indian,False
+"North Indian, Chinese",North Indian,False
+"Cafe, Beverages",North Indian,False
+"Parsi, Iranian",North Indian,False
+"Chinese, Fast Food",North Indian,False
+European,"North Indian, Mughlai",False
+"North Indian, Mughlai, Chinese","North Indian, Chinese",False
+Italian,Mexican,False
+Thai,"North Indian, Mughlai",False
+Cafe,"North Indian, Chinese",False
+"Continental, North Indian, Italian",North Indian,False
+Bakery,Brazilian,False
+"North Indian, Chinese, Fast Food","North Indian, Chinese",False
+"Bakery, Desserts",North Indian,False
+"Cafe, Continental","Fast Food, Burger",False
+"Chinese, Fast Food",North Indian,False
+"Pizza, Fast Food",North Indian,False
+Bihari,North Indian,False
+BBQ,Chinese,False
+"North Indian, Fast Food",North Indian,False
+"South Indian, Chinese",Fast Food,False
+"Bakery, Cafe","Burger, Desserts, Fast Food",False
+Chinese,Mexican,False
+"Burger, American, Fast Food","North Indian, Mughlai",False
+"North Indian, Chinese",North Indian,False
+Bakery,"Bakery, Desserts",False
+"Bakery, Desserts",Cafe,False
+"Desserts, Beverages","Bakery, Desserts, Fast Food",False
+European,Chinese,False
+"North Indian, Chinese",North Indian,False
+"North Indian, Mughlai","North Indian, Mughlai, Chinese",False
+"Fast Food, North Indian",North Indian,False
+"Cafe, Italian, Lebanese","North Indian, Chinese, Italian",False
+North Indian,"North Indian, Chinese",False
+"American, Fast Food, Salad, Healthy Food",Desserts,False
+"North Indian, Chinese",North Indian,False
+"American, Fast Food, Salad, Healthy Food","Fast Food, Burger",False
+"North Indian, Chinese, Continental","North Indian, Mughlai",False
+"Continental, North Indian","Fast Food, Burger",False
+North Indian,North Indian,True
+Japanese,International,False
+"North Indian, Mughlai, Chinese","North Indian, Mughlai",False
+"South Indian, North Indian, Chinese","South Indian, North Indian, Chinese",True
+"North Indian, Chinese",North Indian,False
+"North Indian, Chinese","North Indian, Chinese",True
+"North Indian, Fast Food, Chinese",North Indian,False
+Turkish,"North Indian, Chinese",False
+"North Indian, Mughlai, Chinese","North Indian, Mughlai",False
+"Bakery, Desserts",North Indian,False
+"Street Food, North Indian",Street Food,False
+"North Indian, Chinese","North Indian, Chinese",True
+North Indian,North Indian,True
+Beverages,Street Food,False
+"Fast Food, Chinese, Bakery",North Indian,False
+"Street Food, Mithai",North Indian,False
+"Cafe, Italian, Continental",Cafe,False
+North Indian,North Indian,True
+"North Indian, Chinese, Fast Food","North Indian, Chinese",False
+North Indian,North Indian,True
+North Indian,North Indian,True
+"North Indian, Chinese, Thai","Desserts, Bakery",False
+North Indian,"North Indian, Chinese",False
+"Pizza, Fast Food","Pizza, Fast Food",True
+"Italian, Pizza, Bakery","North Indian, Mughlai",False
+"Chinese, Thai","North Indian, Chinese, Italian",False
+Cafe,North Indian,False
+"Fast Food, Beverages",North Indian,False
+"North Indian, Italian, Continental",Cafe,False
+"South Indian, North Indian, Chinese","North Indian, Mughlai",False
+"North Indian, Mughlai, Chinese","North Indian, Chinese",False
+North Indian,Fast Food,False
+"North Indian, Chinese, Continental","North Indian, Chinese",False
+"Cafe, Continental","North Indian, Continental, Finger Food",False
+"North Indian, Chinese, Mughlai","North Indian, Chinese",False
+North Indian,"Mithai, North Indian",False
+"Mithai, Street Food",Street Food,False
+"North Indian, Chinese, Cafe",Cafe,False
+"Cafe, Italian, Chinese","North Indian, Mughlai",False
+"North Indian, Chinese",North Indian,False
+Chinese,"North Indian, Chinese",False
+Street Food,"Street Food, Bakery",False
+Italian,"North Indian, Mughlai",False
+"Mithai, Street Food",North Indian,False
+Cafe,"North Indian, Mughlai",False
+"South Indian, North Indian, Chinese","North Indian, Chinese",False
+"North Indian, Chinese, South Indian","North Indian, Chinese",False
+"Bakery, Fast Food",Cafe,False
+South Indian,North Indian,False
+North Indian,North Indian,True
+"North Indian, Mughlai","North Indian, Chinese",False
+"Bakery, Desserts, Fast Food",Ice Cream,False
+South Indian,Chinese,False
+"Ice Cream, Desserts",North Indian,False
+"North Indian, Mughlai","North Indian, Mughlai",True
+South Indian,Chinese,False
+North Indian,North Indian,True
+Fast Food,Desserts,False
+"Bakery, Fast Food",North Indian,False
+"Chinese, North Indian, Mughlai","North Indian, Chinese",False
+"Bakery, Desserts, Fast Food",Street Food,False
+"North Indian, Chinese, South Indian",North Indian,False
+Fast Food,"Bakery, Desserts",False
+"American, Fast Food",Chinese,False
+"North Indian, Chinese","North Indian, Chinese",True
+"Chinese, Thai, Asian","North Indian, Mughlai",False
+"Fast Food, Burger","Fast Food, Burger",True
+Seafood,Mexican,False
+"Pizza, Fast Food","North Indian, Mughlai",False
+Pizza,"North Indian, Mughlai",False
+Bakery,North Indian,False
+"Pizza, Italian","North Indian, Chinese",False
+Fast Food,North Indian,False
+"North Indian, Chinese","North Indian, Chinese",True
+"North Indian, Chinese",North Indian,False
+North Indian,North Indian,True
+"Mughlai, North Indian","North Indian, Chinese",False
+"Biryani, Hyderabadi","North Indian, Mughlai",False
+North Indian,North Indian,True
+Bakery,North Indian,False
+"Cafe, Bakery","North Indian, Mughlai",False
+Bakery,Bakery,True
+"North Indian, Chinese",Continental,False
+"North Indian, Continental",Modern Indian,False
+"North Indian, Continental","North Indian, Chinese",False
+Chinese,North Indian,False
+Continental,Cafe,False
+"Biryani, Mughlai","North Indian, Mughlai",False
+"Street Food, Mithai",Fast Food,False
+"Chinese, Seafood, Asian",Chinese,False
+Ice Cream,Street Food,False
+"North Indian, Chinese, South Indian",North Indian,False
+"North Indian, Mughlai",North Indian,False
+Desserts,North Indian,False
+"North Indian, Chinese","North Indian, Chinese",True
+"Fast Food, Street Food",North Indian,False
+Cafe,Italian,False
+Cafe,North Indian,False
+"North Indian, Chinese, South Indian, Seafood, Chettinad","North Indian, Mughlai",False
+"North Indian, Chinese",North Indian,False
+North Indian,"Chinese, Fast Food",False
+South Indian,Street Food,False
+"North Indian, Mughlai","North Indian, Chinese",False
+"Italian, Pizza, Fast Food","North Indian, Mughlai, Chinese",False
+North Indian,North Indian,True
+"Hyderabadi, North Indian, Biryani","Continental, Healthy Food",False
+Cafe,North Indian,False
+"North Indian, Mughlai, Chinese",North Indian,False
+"North Indian, Chinese",North Indian,False
+Chinese,North Indian,False
+"Raw Meats, Fast Food",North Indian,False
+"South Indian, North Indian","North Indian, Chinese",False
+Beverages,North Indian,False
+"North Indian, Chinese, Fast Food","North Indian, Chinese",False
+"South Indian, Biryani",South Indian,False
+"North Indian, Mughlai, Chinese, South Indian","North Indian, Chinese",False
+"Sunda, Indonesian","Sunda, Indonesian",True
+Chinese,North Indian,False
+Italian,Mexican,False
+"North Indian, Fast Food","North Indian, Chinese",False
+"Bakery, Desserts",Cafe,False
+"North Indian, Chinese",North Indian,False
+North Indian,North Indian,True
+North Indian,North Indian,True
+"Biryani, North Indian","Pizza, Fast Food",False
+Breakfast,"Breakfast, Sandwich",False
+Ice Cream,Mughlai,False
+"Fast Food, Beverages","North Indian, Chinese",False
+"Burger, Fast Food",North Indian,False
+"North Indian, South Indian",North Indian,False
+"North Indian, Continental, Chinese",North Indian,False
+"Bakery, Desserts",North Indian,False
+Chinese,North Indian,False
+"Pizza, Fast Food",North Indian,False
+"North Indian, Chinese, Fast Food","North Indian, Mughlai, Chinese",False
+"Chinese, Fast Food",North Indian,False
+Desserts,Bakery,False
+"Ice Cream, Desserts",North Indian,False
+"Fast Food, Chinese",South Indian,False
+North Indian,"North Indian, Chinese",False
+Cafe,Cafe,True
+"North Indian, Chinese",North Indian,False
+Cafe,"North Indian, Chinese",False
+Chinese,"North Indian, Chinese",False
+Desserts,Street Food,False
+"North Indian, Continental, Italian",North Indian,False
+"North Indian, Fast Food",Bakery,False
+Mughlai,"North Indian, Chinese",False
+North Indian,North Indian,True
+"Continental, North Indian",Beverages,False
+Chinese,"North Indian, Mughlai",False
+Chinese,North Indian,False
+"Bakery, Desserts",North Indian,False
+Japanese,"North Indian, Mughlai",False
+"North Indian, Mughlai, Biryani",Chinese,False
+North Indian,North Indian,True
+"North Indian, Mughlai",Cafe,False
+"North Indian, Chinese","North Indian, Mughlai",False
+Cafe,North Indian,False
+North Indian,"Fast Food, Beverages",False
+North Indian,North Indian,True
+"Chinese, North Indian",North Indian,False
+Tea,North Indian,False
+Mughlai,North Indian,False
+North Indian,"North Indian, Chinese",False
+Fast Food,"Burger, Fast Food",False
+"North Indian, Mughlai, Chinese","American, Fast Food, Salad, Healthy Food",False
+"Bakery, Desserts",North Indian,False
+"Desserts, Bakery",North Indian,False
+North Indian,North Indian,True
+"Cafe, Bakery",American,False
+Desserts,Asian,False
+South Indian,North Indian,False
+"North Indian, Chinese","American, Fast Food, Salad, Healthy Food",False
+"Japanese, Sushi","North Indian, Mughlai",False
+Pizza,"North Indian, Chinese",False
+North Indian,North Indian,True
+"Bakery, Desserts",North Indian,False
+Italian,"North Indian, Mughlai",False
+"Breakfast, Burger","American, Burger",False
+"Chinese, Thai","North Indian, Mughlai",False
+Fast Food,Cafe,False
+Ice Cream,North Indian,False
+"Chinese, Fast Food",North Indian,False
+North Indian,North Indian,True
+"North Indian, Mughlai, Chinese",North Indian,False
+"North Indian, South Indian, Fast Food, Street Food, Chinese, Beverages, Desserts, Mithai",Cafe,False
+"Fast Food, Street Food",North Indian,False
+"Lebanese, Arabian, Moroccan","North Indian, Chinese",False
+Cafe,Cafe,True
+"North Indian, Chinese, Fast Food",North Indian,False
+"Mughlai, North Indian, Chinese",North Indian,False
+"Fast Food, Burger","North Indian, Mughlai",False
+"Cafe, Bakery, Desserts","American, Fast Food, Salad, Healthy Food",False
+"Raw Meats, Fast Food",North Indian,False
+"Mithai, Chinese",North Indian,False
+South Indian,"American, Fast Food, Salad, Healthy Food",False
+"North Indian, South Indian, Chinese",North Indian,False
+"South Indian, North Indian, Chinese",Fast Food,False
+"Burger, Seafood, Steak","Japanese, Sushi",False
+Desserts,Street Food,False
+"North Indian, Chinese, Mughlai","North Indian, Chinese",False
+Modern Indian,"Japanese, Sushi",False
+Cafe,North Indian,False
+Finger Food,Chinese,False
+"Chinese, Thai, Japanese","North Indian, Mughlai",False
+"Bakery, Desserts, Cafe",Cafe,False
+Desserts,North Indian,False
+North Indian,Cafe,False
+"Bakery, Fast Food",North Indian,False
+Bakery,Fast Food,False
+North Indian,"North Indian, Chinese",False
+North Indian,North Indian,True
+Thai,Cafe,False
+"Cafe, Continental, Italian",Cafe,False
+Biryani,North Indian,False
+Finger Food,Finger Food,True
+"Raw Meats, Fast Food",North Indian,False
+"North Indian, Chinese","North Indian, Mughlai",False
+"Bakery, Fast Food",North Indian,False
+North Indian,Cafe,False
+Bakery,North Indian,False
+"North Indian, South Indian",North Indian,False
+"Continental, Chinese, North Indian",Chinese,False
+Mexican,North Indian,False
+"Chinese, North Indian, Italian","North Indian, Mughlai",False
+"Chinese, North Indian","North Indian, Chinese",False
+North Indian,North Indian,True
+"Chinese, Asian, Thai",Pizza,False
+Bakery,North Indian,False
+Bakery,Fast Food,False
+"North Indian, Chinese, Mughlai",North Indian,False
+"Chinese, Fast Food",North Indian,False
+Cafe,"North Indian, Chinese",False
+"Bakery, Desserts, Fast Food",North Indian,False
+"Italian, Pizza, Fast Food","North Indian, Mughlai",False
+Finger Food,Finger Food,True
+Fast Food,North Indian,False
+Korean,Chinese,False
+Lucknowi,North Indian,False
+Chinese,North Indian,False
+"North Indian, Chinese",Chinese,False
+Fast Food,North Indian,False
+"Bakery, Fast Food",North Indian,False
+"European, Chinese, North Indian, Italian","North Indian, Mughlai",False
+"North Indian, South Indian, Fast Food, Street Food, Chinese, Beverages, Desserts, Mithai",North Indian,False
+"Beverages, Fast Food",North Indian,False
+North Indian,North Indian,True
+"Biryani, North Indian","North Indian, Chinese",False
+Mughlai,North Indian,False
+Unknown,"American, Burger",False
+"North Indian, Mughlai, Chinese","North Indian, Mughlai",False
+"Chinese, Fast Food",Bakery,False
+"North Indian, Mughlai","North Indian, Chinese",False
+"Kerala, South Indian",North Indian,False
+"North Indian, Chinese, Mughlai","North Indian, Chinese",False
+"Chinese, North Indian",North Indian,False
+"Chinese, North Indian",North Indian,False
+North Indian,"North Indian, Chinese",False
+Biryani,North Indian,False
+"American, Seafood, Steak",Breakfast,False
+"North Indian, Continental","North Indian, Chinese",False
+"North Indian, Chinese",Fast Food,False
+"North Indian, Mughlai","North Indian, Mughlai",True
+"Pizza, Fast Food","Pizza, Fast Food",True
+Street Food,Street Food,True
+"North Indian, Chinese",Fast Food,False
+"North Indian, Fast Food","Fast Food, Burger",False
+"North Indian, South Indian, Chinese, Street Food, Fast Food, Mithai, Desserts","North Indian, Mughlai",False
+"Cafe, Chinese, Italian",Cafe,False
+Modern Indian,"North Indian, Mughlai",False
+"Cafe, Tea","Bakery, Desserts",False
+North Indian,"North Indian, Chinese",False
+"North Indian, Mughlai, Chinese",North Indian,False
+Fast Food,North Indian,False
+North Indian,North Indian,True
+"Mughlai, North Indian","North Indian, Mughlai",False
+Japanese,"North Indian, Mughlai",False
+"Mithai, Street Food",North Indian,False
+Fast Food,Fast Food,True
+Cafe,Cafe,True
+Street Food,Street Food,True
+"European, Mediterranean, North Indian","Japanese, Sushi",False
+"North Indian, Mughlai, Chinese, Seafood","North Indian, Chinese",False
+"Chinese, Mughlai, North Indian",Chinese,False
+Cafe,"North Indian, Mughlai, Chinese",False
+"Biryani, North Indian","North Indian, Chinese",False
+North Indian,Mithai,False
+"North Indian, Bengali",North Indian,False
+Fast Food,North Indian,False
+"Italian, Fast Food",North Indian,False
+"Mithai, Street Food",North Indian,False
+Bakery,North Indian,False
+"Tibetan, Chinese","North Indian, Chinese",False
+"Mughlai, North Indian",North Indian,False
+"South Indian, North Indian, Chinese","North Indian, Chinese",False
+Fast Food,"Bakery, Fast Food",False
+Bar Food,Mexican,False
+Chinese,North Indian,False
+"Burger, Desserts, Fast Food",North Indian,False
+"Mithai, Street Food",Fast Food,False
+"North Indian, Chinese","North Indian, Chinese",True
+North Indian,North Indian,True
+North Indian,North Indian,True
+"North Indian, Mughlai, Chinese","North Indian, Chinese",False
+North Indian,North Indian,True
+North Indian,Fast Food,False
+"North Indian, Chinese, Mughlai",North Indian,False
+Mithai,North Indian,False
+North Indian,Bakery,False
+"American, Fast Food, Salad, Healthy Food","American, Fast Food, Salad, Healthy Food",True
+Street Food,Fast Food,False
+"Continental, North Indian, Asian",Finger Food,False
+Mughlai,"North Indian, Chinese",False
+"Ice Cream, Desserts",North Indian,False
+"Italian, Pizza, Sandwich","Japanese, Sushi",False
+Mithai,Street Food,False
+Italian,Finger Food,False
+"North Indian, Chinese","North Indian, Mughlai",False
+Fast Food,North Indian,False
+North Indian,North Indian,True
+Street Food,Street Food,True
+"North Indian, Mughlai","North Indian, Chinese",False
+"Fast Food, Bakery",Street Food,False
+"Italian, Pizza, Fast Food","North Indian, Mughlai, Chinese",False
+Bakery,North Indian,False
+Chinese,North Indian,False
+Italian,"North Indian, Mughlai",False
+"North Indian, South Indian, Chinese, Mithai",North Indian,False
+Nepalese,"North Indian, Mughlai",False
+"North Indian, Mughlai","North Indian, Chinese",False
+North Indian,North Indian,True
+"Fast Food, Chinese","North Indian, Chinese",False
+Cafe,Cafe,True
+Cafe,North Indian,False
+"North Indian, Chinese",North Indian,False
+"Spanish, Tapas",Fast Food,False
+Pizza,North Indian,False
+"North Indian, South Indian, Chinese",North Indian,False
+Biryani,North Indian,False
+"North Indian, Mughlai, Chinese",North Indian,False
+North Indian,North Indian,True
+South Indian,North Indian,False
+"Burger, Fast Food","American, Fast Food, Salad, Healthy Food",False
+"North Indian, Fast Food","Mughlai, North Indian",False
+"Pizza, Cafe, Italian",Cafe,False
+"North Indian, Mughlai","North Indian, Chinese",False
+"Bakery, Desserts",North Indian,False
+"North Indian, Chinese, South Indian, Mithai","North Indian, Chinese",False
+"Raw Meats, Fast Food",Bakery,False
+Ice Cream,North Indian,False
+Cafe,"North Indian, Mughlai",False
+"American, Burger, Sandwich","Breakfast, Sandwich",False
+Desserts,"Bakery, Fast Food",False
+"North Indian, Mughlai",North Indian,False
+North Indian,"North Indian, Chinese",False
+"American, Fast Food, Salad, Healthy Food","Fast Food, Burger",False
+"Burger, Fast Food",North Indian,False
+"North Indian, Street Food",Street Food,False
+Mithai,North Indian,False
+French,Thai,False
+South Indian,North Indian,False
+"Italian, Mediterranean, Pizza",Pizza,False
+South Indian,North Indian,False
+Cafe,Cafe,True
+Italian,American,False
+North Indian,North Indian,True
+South Indian,"Burger, Fast Food",False
+"Fast Food, North Indian",North Indian,False
+"Mithai, Street Food",North Indian,False
+Fast Food,Street Food,False
+"Japanese, Sushi",Italian,False
+"North Indian, Mughlai",Cafe,False
+Street Food,North Indian,False
+"Bakery, Desserts, Fast Food","Bakery, Desserts, Fast Food",True
+"Brazilian, Bar Food",Brazilian,False
+"Mexican, Fast Food","Chinese, Fast Food",False
+"Street Food, Mithai",North Indian,False
+North Indian,North Indian,True
+"North Indian, Chinese","North Indian, Chinese",True
+Gujarati,Cafe,False
+"Bakery, Desserts",North Indian,False
+Pizza,"North Indian, Chinese",False
+North Indian,North Indian,True
+"Bakery, Chinese",Fast Food,False
+"Chinese, North Indian","North Indian, Chinese",False
+"Italian, Pizza",Seafood,False
+"Chinese, Fast Food",North Indian,False
+"North Indian, Chinese",North Indian,False
+"Ice Cream, Desserts",North Indian,False
+Fast Food,North Indian,False
+"Continental, Italian, North Indian","North Indian, Mughlai",False
+"North Indian, Mughlai, Chinese","North Indian, Mughlai",False
+Cafe,"Bakery, Desserts, Fast Food",False
+"North Indian, Chinese","North Indian, Mughlai",False
+"Bakery, Fast Food",North Indian,False
+"Seafood, North Indian","North Indian, Mughlai",False
+Chinese,North Indian,False
+"South Indian, Chinese, North Indian",Fast Food,False
+Chinese,"North Indian, Mughlai",False
+"North Indian, Mughlai","Pizza, Fast Food",False
+"North Indian, Mughlai","North Indian, Mughlai",True
+"North Indian, Mughlai, Chinese","North Indian, Chinese",False
+Bakery,North Indian,False
+"American, Italian","North Indian, Mughlai",False
+North Indian,North Indian,True
+North Indian,North Indian,True
+"South Indian, Chinese",North Indian,False
+"Raw Meats, Fast Food, North Indian",North Indian,False
+"American, Southern",American,False
+"American, Fast Food, Salad, Healthy Food","Fast Food, Burger",False
+"North Indian, Mughlai, Chinese",North Indian,False
+Ice Cream,North Indian,False
+Continental,Finger Food,False
+"North Indian, Mughlai, Chinese","North Indian, Mughlai",False
+Fast Food,North Indian,False
+Steak,American,False
+"Ice Cream, Desserts",Fast Food,False
+"Chinese, Japanese, Thai",Mexican,False
+North Indian,North Indian,True
+"Pizza, Fast Food",North Indian,False
+Healthy Food,North Indian,False
+"North Indian, Mughlai",Chinese,False
+"North Indian, Chinese",North Indian,False
+Fast Food,North Indian,False
+Cafe,Cafe,True
+North Indian,North Indian,True
+Chinese,"North Indian, Mughlai",False
+Mughlai,North Indian,False
+Mexican,Fast Food,False
+North Indian,North Indian,True
+Cafe,"North Indian, Mughlai",False
+North Indian,"North Indian, Chinese",False
+North Indian,North Indian,True
+North Indian,North Indian,True
+Street Food,North Indian,False
+Desserts,"Burger, Fast Food",False
+Bakery,"North Indian, Chinese",False
+South Indian,North Indian,False
+"Desserts, Ice Cream",Street Food,False
+Bakery,North Indian,False
+Biryani,North Indian,False
+North Indian,North Indian,True
+Asian,Finger Food,False
+Fast Food,North Indian,False
+Mexican,"North Indian, Chinese",False
+"Chinese, Thai","North Indian, Chinese",False
+"Bakery, Desserts","Bakery, Desserts",True
+"South Indian, Chinese",North Indian,False
+Cafe,"North Indian, Chinese",False
+"North Indian, Chinese","North Indian, Chinese",True
+"Chinese, North Indian, South Indian",North Indian,False
+"Desserts, Ice Cream, Fast Food",North Indian,False
+Ice Cream,North Indian,False
+Bakery,North Indian,False
+"Healthy Food, Salad","North Indian, Chinese",False
+"Pizza, Fast Food","Pizza, Fast Food",True
+"Mughlai, North Indian, Chinese","North Indian, Chinese",False
+"American, Seafood, Steak",American,False
+"Chinese, Fast Food",Fast Food,False
+North Indian,North Indian,True
+"Chinese, Continental, North Indian",North Indian,False
+"North Indian, Chinese, Continental","North Indian, Chinese",False
+"Ice Cream, Desserts, Beverages",Fast Food,False
+"North Indian, Chinese",North Indian,False
+"Finger Food, North Indian, Italian","North Indian, Chinese",False
+"North Indian, South Indian, Chinese","North Indian, Mughlai",False
+"North Indian, Chinese, Mughlai","North Indian, Chinese",False
+"Mithai, Street Food",Mithai,False
+Lebanese,Street Food,False
+"Lebanese, Arabian","North Indian, Mughlai",False
+North Indian,Chinese,False
+"North Indian, Mughlai","North Indian, Chinese",False
+"Chinese, Seafood","North Indian, Mughlai",False
+"North Indian, Chinese, Italian, Continental","North Indian, Chinese",False
+North Indian,Cafe,False
+Chinese,Fast Food,False
+Mithai,North Indian,False
+"Cafe, Tea",Fast Food,False
+"Pizza, Fast Food",Desserts,False
+"Raw Meats, North Indian, Fast Food",North Indian,False
+North Indian,Fast Food,False
+"Street Food, Fast Food",North Indian,False
+"Italian, Pizza, Bakery","Pizza, Fast Food",False
+"South Indian, North Indian",Bakery,False
+Chinese,North Indian,False
+Ice Cream,North Indian,False
+"Chinese, North Indian, Fast Food",Cafe,False
+"North Indian, Mughlai",North Indian,False
+"North Indian, Chinese",North Indian,False
+"Chinese, Fast Food","North Indian, Chinese",False
+Mughlai,North Indian,False
+Seafood,"North Indian, Mughlai",False
+"North Indian, Mughlai, Chinese",North Indian,False
+"North Indian, Chinese","North Indian, Chinese",True
+North Indian,North Indian,True
+"North Indian, Chinese",North Indian,False
+Kerala,North Indian,False
+"Bengali, North Indian",North Indian,False
+North Indian,North Indian,True
+Fast Food,North Indian,False
+"North Indian, South Indian, Fast Food","North Indian, Mughlai, Chinese",False
+"South Indian, North Indian, Chinese","Burger, Fast Food",False
+North Indian,"North Indian, Chinese",False
+"American, Breakfast",American,False
+"North Indian, Chinese, Continental","North Indian, Chinese",False
+"North Indian, Chinese",North Indian,False
+Pizza,North Indian,False
+North Indian,North Indian,True
+Bakery,North Indian,False
+"North Indian, Chinese, Fast Food",North Indian,False
+"North Indian, Chinese, Continental, Italian","North Indian, Mughlai",False
+"North Indian, South Indian, Street Food","North Indian, Chinese",False
+"American, Fast Food, Salad, Healthy Food","American, Fast Food, Salad, Healthy Food",True
+"Mediterranean, Italian","North Indian, Mughlai",False
+North Indian,North Indian,True
+South Indian,North Indian,False
+Finger Food,"North Indian, Chinese",False
+North Indian,North Indian,True
+Ice Cream,Fast Food,False
+"Burger, Fast Food","North Indian, Chinese",False
+"Street Food, Desserts",North Indian,False
+"North Indian, Chinese, Mughlai",North Indian,False
+"North Indian, Mughlai, Chinese","North Indian, Mughlai",False
+"North Indian, Mughlai","North Indian, Mughlai",True
+"North Indian, Mughlai, Chinese",Finger Food,False
+"Bakery, Mithai",North Indian,False
+"Cafe, Chinese, Fast Food","North Indian, Chinese",False
+North Indian,North Indian,True
+Beverages,North Indian,False
+North Indian,"North Indian, Chinese",False
+"Ice Cream, Beverages",North Indian,False
+North Indian,North Indian,True
+"Ice Cream, Desserts",Chinese,False
+"Cafe, Italian",Cafe,False
+North Indian,"North Indian, Mughlai, Chinese",False
+Chinese,Mexican,False
+Italian,American,False
+Pizza,"North Indian, Chinese",False
+"Bakery, Desserts","North Indian, Chinese",False
+"Chinese, Mughlai, North Indian","North Indian, Chinese",False
+"North Indian, South Indian",North Indian,False
+Cafe,"North Indian, Chinese",False
+"North Indian, Chinese","North Indian, Chinese",True
+Cafe,"North Indian, Mughlai",False
+"Mithai, Street Food",North Indian,False
+"North Indian, Continental, Asian","North Indian, Chinese",False
+North Indian,Street Food,False
+Chinese,North Indian,False
+"Ice Cream, Desserts",North Indian,False
+Chinese,North Indian,False
+"North Indian, South Indian, Chinese, Street Food, Fast Food, Mithai, Desserts",North Indian,False
+"Asian, Chinese",Mexican,False
+"North Indian, Mughlai",North Indian,False
+"North Indian, Fast Food","North Indian, Chinese",False
+"Fast Food, North Indian",North Indian,False
+"American, Breakfast, Burger",Mexican,False
+Fast Food,Fast Food,True
+Biryani,North Indian,False
+Finger Food,Finger Food,True
+"Mughlai, North Indian, Chinese",North Indian,False
+Beverages,North Indian,False
+Mughlai,North Indian,False
+Bakery,North Indian,False
+"Chinese, Fast Food",Fast Food,False
+"Chinese, South Indian, North Indian",North Indian,False
+"Bakery, Desserts, Fast Food",Street Food,False
+"Pizza, Fast Food","North Indian, Chinese",False
+"Chinese, Fast Food",North Indian,False
+Kashmiri,"North Indian, Mughlai",False
+"Japanese, Steak, Sushi",American,False
+"Bakery, Fast Food",North Indian,False
+"North Indian, Chinese","Pizza, Fast Food",False
+"South Indian, Chinese",North Indian,False
+"North Indian, Mughlai","North Indian, Chinese",False
+"Mexican, Italian",North Indian,False
+"Continental, Italian","North Indian, Mughlai",False
+"North Indian, Mughlai","North Indian, Chinese",False
+Beverages,North Indian,False
+Cafe,Finger Food,False
+Pizza,Mexican,False
+Fast Food,North Indian,False
+"North Indian, South Indian, Chinese",North Indian,False
+"North Indian, Mediterranean, Asian","North Indian, Mughlai",False
+"Desserts, Bakery","North Indian, Mughlai",False
+"Mithai, North Indian, South Indian, Street Food",North Indian,False
+"Mithai, Street Food, North Indian",Cafe,False
+"Fast Food, Street Food",North Indian,False
+"Indian, Curry",American,False
+"North Indian, Chinese","North Indian, Chinese",True
+"North Indian, Continental, Chinese, Italian","Pizza, Italian",False
+"Street Food, North Indian, South Indian, Mithai",North Indian,False
+"Bakery, Fast Food",North Indian,False
+"North Indian, Chinese","North Indian, Chinese",True
+"Mithai, South Indian, Street Food",Street Food,False
+"North Indian, Asian, Continental","Chinese, North Indian, Italian",False
+"Bakery, Desserts, Fast Food",North Indian,False
+North Indian,"North Indian, Chinese",False
+Beverages,Fast Food,False
+"Fast Food, Chinese",North Indian,False
+North Indian,North Indian,True
+North Indian,"North Indian, Chinese",False
+Mithai,North Indian,False
+"North Indian, Mughlai",North Indian,False
+North Indian,Fast Food,False
+"North Indian, Fast Food",Fast Food,False
+"North Indian, Mughlai",Cafe,False
+"Bakery, Desserts",North Indian,False
+Bakery,North Indian,False
+Street Food,North Indian,False
+"Desserts, Cafe","Brazilian, Bar Food",False
+North Indian,North Indian,True
+"Chinese, Fast Food",North Indian,False
+"Chinese, North Indian, Mughlai, Continental","North Indian, Mughlai",False
+North Indian,Cafe,False
+North Indian,North Indian,True
+"North Indian, Chinese",North Indian,False
+"North Indian, Mughlai",Cafe,False
+Chinese,"North Indian, Mughlai",False
+"North Indian, Continental, Italian","North Indian, Mughlai",False
+Bakery,North Indian,False
+North Indian,Chinese,False
+"North Indian, Chinese, Mughlai","North Indian, Chinese",False
+"Fast Food, Beverages",North Indian,False
+"Lebanese, Mediterranean, Middle Eastern, Arabian",Cafe,False
+North Indian,North Indian,True
+"Chinese, Fast Food",Chinese,False
+"North Indian, Mughlai, Chinese","North Indian, Chinese",False
+Raw Meats,North Indian,False
+"North Indian, Chinese","North Indian, Mughlai, Chinese",False
+"Italian, Pizza, Fast Food","North Indian, Mughlai, Chinese",False
+South Indian,Fast Food,False
+"North Indian, Chinese",North Indian,False
+Street Food,"Street Food, Bakery",False
+"Bakery, Desserts",Cafe,False
+South Indian,North Indian,False
+"Continental, North Indian, Chinese","North Indian, Mughlai",False
+Mughlai,North Indian,False
+"Pizza, Bar Food",Mexican,False
+Continental,Finger Food,False
+"Ice Cream, Desserts",North Indian,False
+Seafood,Breakfast,False
+"North Indian, Mughlai","Pizza, Fast Food",False
+"North Indian, Chinese, Fast Food","North Indian, Mughlai",False
+"North Indian, Chinese, Mughlai","North Indian, Mughlai",False
+North Indian,North Indian,True
+"European, Continental",North Indian,False
+"North Indian, Mughlai, Biryani","Burger, Fast Food",False
+Chinese,North Indian,False
+Bakery,North Indian,False
+North Indian,"Bakery, Desserts, Fast Food",False
+Ice Cream,North Indian,False
+Street Food,Street Food,True
+"North Indian, Chinese","North Indian, Chinese",True
+"Mughlai, North Indian",North Indian,False
+Fast Food,North Indian,False
+"Tibetan, Chinese",North Indian,False
+Cafe,"Bakery, Desserts, Fast Food",False
+"Mithai, Fast Food",North Indian,False
+"Burmese, Chinese, Japanese, Malaysian, Thai","North Indian, Mughlai",False
+South Indian,North Indian,False
+Fast Food,"Fast Food, Burger",False
+North Indian,North Indian,True
+"Bakery, Fast Food, Desserts",North Indian,False
+Cafe,Street Food,False
+"American, Pizza, Bar Food",Mexican,False
+"Chinese, North Indian",North Indian,False
+North Indian,Cafe,False
+Fast Food,Fast Food,True
+"American, Fast Food, Burger","American, Fast Food, Salad, Healthy Food",False
+"Street Food, Mithai",North Indian,False
+"Mithai, Street Food",North Indian,False
+North Indian,North Indian,True
+"North Indian, Chinese, South Indian, Fast Food",Cafe,False
+"Pizza, Fast Food","Pizza, Fast Food",True
+Healthy Food,North Indian,False
+"American, Steak",North Indian,False
+"Continental, American, Italian","North Indian, Mughlai",False
+British,Desserts,False
+North Indian,North Indian,True
+"Bakery, Fast Food",North Indian,False
+North Indian,North Indian,True
+Street Food,Street Food,True
+"Italian, Continental, European, Cafe",North Indian,False
+"Bakery, Fast Food",North Indian,False
+Fast Food,North Indian,False
+"North Indian, Chinese, Mughlai",North Indian,False
+North Indian,North Indian,True
+"North Indian, Chinese",North Indian,False
+"North Indian, Mughlai, Chinese, Fast Food","North Indian, Chinese",False
+"North Indian, Chinese, Fast Food","North Indian, Chinese",False
+"Burger, Desserts, Fast Food",Cafe,False
+American,American,True
+"Healthy Food, Continental","North Indian, Mughlai",False
+"North Indian, Chinese, Fast Food",North Indian,False
+"Mithai, Street Food",North Indian,False
+"Fast Food, Burger","Bakery, Fast Food",False
+Chinese,North Indian,False
+"North Indian, South Indian, Chinese",Cafe,False
+"American, Burger",Mexican,False
+Finger Food,"North Indian, Chinese",False
+"Indian, North Indian","Bakery, Desserts",False
+"North Indian, Chinese, Finger Food",Chinese,False
+South Indian,North Indian,False
+North Indian,North Indian,True
+"Italian, Pizza","North Indian, Mughlai, Chinese",False
+Chinese,North Indian,False
+"North Indian, Chinese","North Indian, Mughlai, Chinese",False
+"North Indian, Chinese","North Indian, Chinese",True
+"Beverages, Fast Food","North Indian, Chinese, South Indian, Fast Food",False
+Desserts,North Indian,False
+Bakery,Brazilian,False
+Fast Food,North Indian,False
+Mexican,Mexican,True
+"Tea, Fast Food",North Indian,False
+"Mughlai, North Indian",North Indian,False
+Finger Food,Italian,False
+American,Mexican,False
+Fast Food,North Indian,False
+"North Indian, Chinese",North Indian,False
+North Indian,North Indian,True
+"North Indian, Mughlai, Chinese","North Indian, Chinese",False
+"North Indian, Mughlai","North Indian, Chinese",False
+Fast Food,North Indian,False
+Street Food,Fast Food,False
+"Chinese, Italian, Fast Food","North Indian, Mughlai",False
+"North Indian, Mughlai, Chinese",Cafe,False
+North Indian,North Indian,True
+Bakery,North Indian,False
+"North Indian, Chinese",North Indian,False
+"Chinese, Thai","North Indian, Mughlai",False
+"North Indian, Mithai",North Indian,False
+"Bakery, Desserts",North Indian,False
+North Indian,North Indian,True
+Street Food,Street Food,True
+"Italian, Pizza, Fast Food","North Indian, Mughlai, Chinese",False
+"Chinese, Fast Food","North Indian, Chinese",False
+Kashmiri,"North Indian, Chinese",False
+Mughlai,North Indian,False
+"North Indian, Chinese","North Indian, Mughlai",False
+"Mithai, Fast Food",North Indian,False
+"Continental, Healthy Food",Cafe,False
+"North Indian, South Indian",Chinese,False
+"North Indian, Chinese","Burger, Desserts, Fast Food",False
+North Indian,North Indian,True
+"North Indian, Mughlai, Chinese","North Indian, Chinese",False
+North Indian,"North Indian, Chinese",False
+North Indian,North Indian,True
+"North Indian, Chinese, Continental","North Indian, Chinese, Continental",True
+Bakery,North Indian,False
+Mughlai,"Fast Food, Burger",False
+Bakery,North Indian,False
+Cafe,Cafe,True
+Cafe,North Indian,False
+Bakery,North Indian,False
+"North Indian, Mughlai","North Indian, Chinese",False
+"North Indian, Biryani, Chinese, Fast Food","North Indian, Biryani, Chinese, Fast Food",True
+"North Indian, Mughlai","Italian, Pizza, Fast Food",False
+"American, Burger",Street Food,False
+Fast Food,"North Indian, Chinese",False
+"Street Food, Chinese",North Indian,False
+Mithai,North Indian,False
+"North Indian, Chinese",North Indian,False
+Fast Food,"Cafe, Bakery, Desserts",False
+Cafe,North Indian,False
+Fast Food,North Indian,False
+"Cafe, Continental",North Indian,False
+Sushi,Cafe,False
+"Fast Food, North Indian, South Indian",Bakery,False
+"North Indian, Mughlai",North Indian,False
+Fast Food,North Indian,False
+Fast Food,North Indian,False
+"North Indian, Chinese","Fast Food, Burger",False
+North Indian,Street Food,False
+"Asian, Chinese",Mexican,False
+Juices,North Indian,False
+Fast Food,North Indian,False
+"Bakery, Desserts",North Indian,False
+"Mithai, Street Food",Street Food,False
+Cafe,"North Indian, Chinese",False
+Chinese,North Indian,False
+"Fast Food, Chinese",Cafe,False
+"Mughlai, Chinese",North Indian,False
+Mithai,North Indian,False
+"Chinese, South Indian",North Indian,False
+"North Indian, Chinese","North Indian, Mughlai, Chinese",False
+Italian,Cafe,False
+"Pizza, Fast Food","North Indian, Mughlai",False
+"North Indian, Mughlai, Chinese","North Indian, Chinese",False
+"North Indian, South Indian, Chinese",North Indian,False
+"Beverages, Fast Food",North Indian,False
+Chinese,Chinese,True
+Chinese,North Indian,False
+"North Indian, Street Food, Mithai",North Indian,False
+"North Indian, Chinese",Cafe,False
+"North Indian, Mughlai","North Indian, Chinese",False
+"Cafe, North Indian, Continental",Cafe,False
+Fast Food,North Indian,False
+"Chinese, North Indian","North Indian, Chinese",False
+Asian,"North Indian, Chinese",False
+Fast Food,North Indian,False
+"Mithai, Street Food",North Indian,False
+North Indian,"North Indian, South Indian, Fast Food, Street Food, Mithai",False
+"American, Fast Food, Salad, Healthy Food","American, Fast Food, Salad, Healthy Food",True
+"North Indian, Continental, Chinese","North Indian, Chinese",False
+"North Indian, Chinese, Street Food",Chinese,False
+"North Indian, Chinese","North Indian, Mughlai, Chinese",False
+"Tea, Fast Food",Fast Food,False
+"South Indian, Fast Food",North Indian,False
+"Chinese, Fast Food, North Indian",North Indian,False
+Fast Food,Street Food,False
+"South Indian, North Indian, Chinese","North Indian, Chinese",False
+"Raw Meats, Fast Food",North Indian,False
+"American, BBQ, Steak",American,False
+Street Food,North Indian,False
+"Chinese, Thai, Asian","North Indian, Chinese",False
+Desserts,North Indian,False
+"Continental, Italian","North Indian, Mughlai",False
+Chinese,North Indian,False
+"North Indian, South Indian, Chinese, Street Food, Fast Food, Mithai, Desserts","Burger, Desserts, Fast Food",False
+"North Indian, Mughlai","North Indian, Mughlai",True
+"Cafe, Tea",Fast Food,False
+"North Indian, Mughlai",North Indian,False
+Street Food,Street Food,True
+"Cafe, Continental, Italian","North Indian, Mughlai",False
+"Mithai, Bakery",North Indian,False
+Pizza,American,False
+"North Indian, Italian",Cafe,False
+North Indian,"Bakery, Desserts",False
+"Raw Meats, North Indian, Fast Food",North Indian,False
+"Japanese, Sushi, Thai",Mexican,False
+Cafe,Cafe,True
+"Street Food, South Indian",North Indian,False
+Chinese,North Indian,False
+Brazilian,Street Food,False
+"American, Fast Food, Salad, Healthy Food","Fast Food, Burger",False
+"North Indian, Mughlai, Chinese, Continental",North Indian,False
+North Indian,North Indian,True
+"North Indian, Continental","North Indian, Mughlai",False
+"Street Food, North Indian",North Indian,False
+Fast Food,North Indian,False
+"Chinese, North Indian",North Indian,False
